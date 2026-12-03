@@ -1,0 +1,13 @@
+.Tabla {
+    border-collapse: collapse;
+    margin: 30px auto;
+}
+
+th,td{
+    text-align: center;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+}
+th{
+    background-color: cornflowerblue;
+}
